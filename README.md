@@ -63,7 +63,7 @@ All positioning, colors, and fonts are configured in [`scripts/carousel_config.p
 
 ### Step 3: Generate Images with Nano Banana Pro
 
-Use [Nano Banana Pro](https://nanobananapro.com) (powered by Google Gemini 2.5 Flash) to generate 2 visuals per post.
+Use Nano Banana Pro (powered by Google Gemini 2.5 Flash) to generate 2 visuals per post.
 
 **Setup:**
 1. Get a Google Gemini API key at [ai.google.dev](https://ai.google.dev/)
