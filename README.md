@@ -2,7 +2,7 @@
 
 Automate your Instagram carousel content creation with AI-generated images and Python-powered slide generation. From brainstorm to scheduled posts in minutes.
 
-This is the exact setup I use to run [@reveur.ai](https://www.instagram.com/reveur.ai/) on Instagram — a dream interpretation account with fully automated carousel content.
+This is the exact setup I used to run [@reveur_ai](https://www.instagram.com/reveur_ai/) on Instagram — a dream interpretation account with fully automated carousel content.
 
 ## Quick Start
 
