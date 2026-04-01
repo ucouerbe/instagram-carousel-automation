@@ -1,0 +1,4 @@
+Pillow==11.3.0
+pilmoji==2.0.4
+emoji==1.7.0
+requests>=2.28.0

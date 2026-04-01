@@ -1,0 +1,23 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+venv/
+
+# Generated files
+posts/**/slide*.png
+posts/**/metadata.html
+
+# Large emoji fonts (see README for setup)
+assets/fonts/AppleColorEmoji.ttc
+assets/fonts/NotoColorEmoji.ttf
+
+# OS
+.DS_Store
+Thumbs.db
